@@ -1,0 +1,118 @@
+---
+interface Props {
+  variant?: 'horizontal' | 'isotipo';
+  theme?: 'dark' | 'light';
+  showTagline?: boolean;
+  idPrefix?: string;
+  class?: string;
+}
+
+const {
+  variant = 'horizontal',
+  theme = 'dark',
+  showTagline = true,
+  idPrefix = 'mentor',
+  class: className = '',
+} = Astro.props;
+
+const gradId = `${idPrefix}-cinta-grad`;
+const primaryColor = theme === 'dark' ? '#FFFFFF' : '#0B1220';
+const iconSizeClass =
+  variant === 'isotipo'
+    ? 'h-8 w-8 min-h-[24px] min-w-[24px] shrink-0'
+    : 'h-10 w-10 min-h-[24px] min-w-[24px] shrink-0';
+---
+
+{
+  variant === 'isotipo' ? (
+    <span class={`inline-flex items-center justify-center p-2 min-w-[24px] min-h-[24px] select-none ${className}`}>
+      <svg
+        viewBox="0 0 64 64"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        class={iconSizeClass}
+        role="img"
+        aria-label="Isotipo Mentor UCE"
+      >
+        <defs>
+          <linearGradient id={gradId} x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#38BDF8" />
+            <stop offset="100%" stop-color="#6366F1" />
+          </linearGradient>
+        </defs>
+        <circle cx="21" cy="17" r="5" fill={primaryColor} />
+        <path
+          d="M12 39C12 29.6 17.5 24.5 24 24.5C28.2 24.5 31.4 27 33.5 30.8"
+          stroke={primaryColor}
+          stroke-width="4.5"
+          stroke-linecap="round"
+        />
+        <circle cx="43" cy="19" r="4.5" fill={`url(#${gradId})`} />
+        <path
+          d="M52 39C52 30.2 46.8 25.5 40.5 25.5C36.4 25.5 33.4 27.6 31.2 31.2"
+          stroke={`url(#${gradId})`}
+          stroke-width="4.5"
+          stroke-linecap="round"
+        />
+        <circle cx="32" cy="31" r="2.6" fill={`url(#${gradId})`} />
+        <path
+          d="M10 43.5C17.5 40.5 25.2 41.2 32 45C38.8 41.2 46.5 40.5 54 43.5V51.5C46.5 48.5 38.8 49.2 32 53C25.2 49.2 17.5 48.5 10 51.5V43.5Z"
+          fill={primaryColor}
+        />
+      </svg>
+    </span>
+  ) : (
+    <div class={`inline-flex items-center gap-3 p-2 min-w-[96px] select-none ${className}`}>
+      <svg
+        viewBox="0 0 64 64"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        class={iconSizeClass}
+        role="img"
+        aria-label="Isotipo Mentor UCE"
+      >
+        <defs>
+          <linearGradient id={gradId} x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#38BDF8" />
+            <stop offset="100%" stop-color="#6366F1" />
+          </linearGradient>
+        </defs>
+        <circle cx="21" cy="17" r="5" fill={primaryColor} />
+        <path
+          d="M12 39C12 29.6 17.5 24.5 24 24.5C28.2 24.5 31.4 27 33.5 30.8"
+          stroke={primaryColor}
+          stroke-width="4.5"
+          stroke-linecap="round"
+        />
+        <circle cx="43" cy="19" r="4.5" fill={`url(#${gradId})`} />
+        <path
+          d="M52 39C52 30.2 46.8 25.5 40.5 25.5C36.4 25.5 33.4 27.6 31.2 31.2"
+          stroke={`url(#${gradId})`}
+          stroke-width="4.5"
+          stroke-linecap="round"
+        />
+        <circle cx="32" cy="31" r="2.6" fill={`url(#${gradId})`} />
+        <path
+          d="M10 43.5C17.5 40.5 25.2 41.2 32 45C38.8 41.2 46.5 40.5 54 43.5V51.5C46.5 48.5 38.8 49.2 32 53C25.2 49.2 17.5 48.5 10 51.5V43.5Z"
+          fill={primaryColor}
+        />
+      </svg>
+      <div class="flex flex-col leading-none">
+        <span
+          class="font-display text-2xl font-bold tracking-[-0.02em]"
+          style={`color: ${primaryColor};`}
+        >
+          Mentor
+        </span>
+        {showTagline && (
+          <span
+            class="mt-1 font-sans text-[11px] font-medium tracking-wide bg-clip-text text-transparent"
+            style="background-image: linear-gradient(135deg, #38BDF8 0%, #6366F1 100%);"
+          >
+            Enseñar también es aprender
+          </span>
+        )}
+      </div>
+    </div>
+  )
+}

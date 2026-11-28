@@ -1,0 +1,7 @@
+/apps/web/node_modules
+/apps/web/dist
+/apps/landing/.astro
+/apps/api/target
+/apps/landing/node_modules
+/apps/landing/dist
+/apps/web/.vite
