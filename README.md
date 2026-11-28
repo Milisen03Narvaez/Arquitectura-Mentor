@@ -7,8 +7,8 @@ Plataforma web de tutorías entre pares para la **Universidad Central del Ecuado
 | Recurso | Enlace |
 | :--- | :--- |
 | **Repositorio GitHub** | [https://github.com/Milisen03Narvaez/Arquitectura-Mentor](https://github.com/Milisen03Narvaez/Arquitectura-Mentor) |
-| **Espacio Confluence** | [https://cnff001.atlassian.net/wiki/x/r4CV](https://cnff001.atlassian.net/wiki/x/r4CV) `<!-- [PEGAR_ENLACE_CONFLUENCE] -->` |
-| **Prototipo Figma** | [https://www.figma.com/proto/YKdtPGqpgKXsfkJPIsBmYx/Mentor-web?node-id=1-76&p=f&t=1QUl04D1SH3R7RHB-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=11%3A1889](https://www.figma.com/proto/YKdtPGqpgKXsfkJPIsBmYx/Mentor-web?node-id=1-76&p=f&t=1QUl04D1SH3R7RHB-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=11%3A1889) `<!-- [PEGAR_ENLACE_FIGMA] -->` |
+| **Espacio Confluence** | [https://cnff001.atlassian.net/wiki/x/r4CV](https://cnff001.atlassian.net/wiki/x/r4CV)  |
+| **Prototipo Figma** | [https://www.figma.com/proto/YKdtPGqpgKXsfkJPIsBmYx/Mentor-web?node-id=1-76&p=f&t=1QUl04D1SH3R7RHB-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=11%3A1889](https://www.figma.com/proto/YKdtPGqpgKXsfkJPIsBmYx/Mentor-web?node-id=1-76&p=f&t=1QUl04D1SH3R7RHB-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=11%3A1889)  |
 
 ---
 
